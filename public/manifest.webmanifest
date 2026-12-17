@@ -1,0 +1,10 @@
+{
+  "name": "Hollow Manor",
+  "short_name": "Hollow Manor",
+  "description": "Hollow Manor by SL Developers — Multiplayer 3D stealth horror escape game.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#060608",
+  "theme_color": "#060608"
+}

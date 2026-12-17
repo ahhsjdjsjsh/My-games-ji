@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hollow Manor</string>
+    <string name="title_activity_main">Hollow Manor</string>
+    <string name="package_name">com.sldevelopers.hollowmanor</string>
+    <string name="custom_url_scheme">com.sldevelopers.hollowmanor</string>
+    <string name="developer_team">SL Developers</string>
+</resources>

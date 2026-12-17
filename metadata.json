@@ -1,0 +1,6 @@
+{
+  "name": "Granny: House of Shadows",
+  "description": "A first-person 3D stealth horror escape game. Sneak through Granny's decrepit house, solve interconnected escape puzzles, hide in wardrobes and under beds, and survive 5 days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
